@@ -1,0 +1,9 @@
+ID Factura: FAC1755038079051
+Fecha: 2025-08-12
+Cliente: Maria
+-------------------------------------------
+PROD03 | Tornillos | 10 | 80.5 | 805.0
+PROD04 | Trigo | 1 | 5000.0 | 5000.0
+-------------------------------------------
+Total Cantidad: 11
+Total Productos: 5805.0

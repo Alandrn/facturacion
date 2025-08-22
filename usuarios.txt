@@ -1,0 +1,3 @@
+alan|Alan|Duran|1234|0
+lupita|Guadalupe|Mendoza|lupita|1
+mario|Mario|Hernandez|mario|1
